@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tom And Jarry</title>
+    <Style>*{
+    margin: 0;
+    padding:0;
+
+box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: dimgray;
+}
+.container{
+    animation:scale-up 0.5s linear;
+
+}
+.newsletter{
+    width: 900px;
+    background-color: whitesmoke;
+    padding: 10px;
+    border: 1px solid black;
+    animation: rotate 0.09s linear 5;
+
+}
+
+
+.name{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+    font-size: 60px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px 5px;
+   
+}
+
+.centent{
+display: flex;
+}
+.left-side{
+    display: flex;
+    flex-direction: column;
+}
+
+.left-side h2{
+    display: flex;
+    flex-direction: column;
+    border-radius: 1px solid black;
+    padding: 10px 5px;
+}
+.left-side div{
+    display: flex;
+}
+.left-side div p{
+    padding: 5px;
+}
+.right-side{
+    padding: 0 10px;
+    font-size: x-small;
+}
+.img{
+    height: 400px;
+}
+@keyframes rotate{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(-360deg);}
+}
+@keyframes scale-up{
+    0%{transform: scale(1%);}
+    100%{transform: scale(100%);}
+}
+ .p{
+    text-align: justify;
+    column-gap: 20px;
+ }</Style>
+</head>
+<body>
+    <div class="container">
+        <div class="newsletter">
+            <section class="name">
+                <p>BV NewsExpress</p>
+            </section>
+            <section class="info">
+                <p>DAILY NEWS</p>
+            </section>
+            <section class="content">
+                <article class="left-side">
+                    <h2>
+                        <span>Child Loves</span>
+                        <span>Motu Patlu</span>
+                    </h2>
+                    <div class="p">
+                        <p>
+                            
+Motu Patlu is an Indian animated sitcom that premiered on Nickelodeon in India on 16 October 2012. This show is available in Hindi, Tamil, Telugu, Malayalam, Marathi, Kannada, Odia and Bengali. The series is adapted from the classic comic strip Lotpot.It focuses on the misadventures of two friends, Motu and Patlu, landing in trouble and comical situations, later being rescued only by luck. It is one of the most popular kids' shows in India.
+
+                        </p>
+                    
+                        <p>
+                        Motu and Patlu are two friends living in Furfuri Nagar.[8] Samosas are Motu's favorite food, and he frequently tries to steal them from a small shopkeeper named Chaiwala who makes the best samosas in the town, along with selling tea. After Motu eats samosas, he temporarily gains more energy and strength. Motu is mainly the black sheep of the duo, unintentionally creating problems due to his incompetency while Patlu is the smart one who always tries to stop him. The two land in trouble and comical situations, later being rescued only by luck. Ghasitaram occasionally misdirects and swindles them by making them try Dr. Jhatka's vast repertoire of quirky gadgets and gizmos.
+
+The main antagonist of the series is a criminal named "John the Don" (briefly and very famously known as John) who is accompanied by his two big but weak and dumb henchmen, Number 1 and Number 2 who steal people's money and jewelry and create havoc in Furfuri Nagar. John intends to become a don (gangster), but his plans always fail due to the heroic actions of Motu and Patlu, who trap and expose him and his plans tit for tat. In some episodes, John tries to harm them by stealing Dr. Jhatka's newest gadget and using it against Motu and Patlu, but they eventually manage to give John a taste of his own medicine.             
+</p>
+                    </div>
+                </article>
+                <article class="right-side">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/3/3b/Motu_Patlu.Jpg" alt="Motu Patlu">
+                    <p>"Motu Patlu" friendship is proof that even the biggest rivals can be the best of friends when they choose laughter over fights."</p>
+                </article>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
